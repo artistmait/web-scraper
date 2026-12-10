@@ -1,0 +1,34 @@
+/* Hallmark v2.0.0 | shape: app screen | genre: modern-minimal | theme: warm neutral | signature: URL form */
+/* Critique: A single left-aligned form keeps the URL and primary action together. */
+@import "tailwindcss";
+
+:root {
+  --paper: #f7f7f3;
+  --surface: #fff;
+  --ink: #20241f;
+  --muted: #555a51;
+  --border: #80867b;
+  --hover: #383e36;
+  --pressed: #111410;
+  --focus: #3b624a;
+  --sans: system-ui, 'Segoe UI', sans-serif;
+
+  font-family: var(--sans);
+  color: var(--ink);
+  background: var(--paper);
+}
+
+html,
+body {
+  overflow-x: clip;
+}
+
+:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 3px;
+}
+
+:disabled {
+  cursor: not-allowed;
+  opacity: 0.55;
+}

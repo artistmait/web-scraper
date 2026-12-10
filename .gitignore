@@ -1,0 +1,7 @@
+.venv/
+.env
+.env.*
+!.env.example
+.agents/
+/skills-lock.json
+__pycache__/

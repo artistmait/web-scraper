@@ -1,0 +1,9 @@
+.git
+.agents
+.venv
+**/.env
+**/.env.*
+**/__pycache__
+**/node_modules
+**/dist
+skills-lock.json
